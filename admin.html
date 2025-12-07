@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - JR Unick Atta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Admin Panel</h1>
+        <p>Update Product Price & Add Photos</p>
+    </header>
+
+    <section class="admin-box">
+
+        <h2>Update Price List</h2>
+
+        <textarea id="priceBox" rows="12">
+☀ Sultan
+3ml — 250৳
+
+🍃 Green Bakhur
+1ml — ❌ Stock Out
+3ml — 150৳
+
+🌙 Jopy
+3ml — 140৳
+
+❄ Cool Water
+1ml — ❌ Stock Out
+3ml — 150৳
+
+🌸 Salma
+3ml — 100৳
+
+📦 অর্ডার করুন এখনই WhatsApp এ!
+🛍 Premium Attar | Best Price | Trusted Quality
+        </textarea>
+
+        <button onclick="savePrice()">Save Price</button>
+
+        <hr>
+
+        <h2>Add Product Images</h2>
+        <p>images ফোল্ডারের ভিতরে ছবি রাখবে (pic1, pic2, pic3...)</p>
+
+    </section>
+
+    <script>
+        function savePrice() {
+            const data = document.getElementById("priceBox").value;
+            localStorage.setItem("priceList", data);
+            alert("Price Updated Successfully!");
+        }
+    </script>
+
+</body>
+</html>
